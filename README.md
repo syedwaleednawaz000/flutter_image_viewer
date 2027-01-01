@@ -15,3 +15,16 @@ dependencies:
   flutter:
     sdk: flutter
   flutter_image_viewer: ^1.0.0
+
+---
+
+## About the Author
+
+**Syed Waleed Nawaz** — AI & Product Engineer with 6+ years shipping production AI agents, LLM integrations (Claude, OpenAI, Gemini), and Flutter apps for US, UK & UAE startups.
+
+- Portfolio: [syedwaleednawaz.com](https://syedwaleednawaz.com)
+- Engineering blog: [syedwaleednawaz.com/articles](https://syedwaleednawaz.com/articles)
+- Hire me: [syedwaleednawaz.com/services](https://syedwaleednawaz.com/services)
+- LinkedIn: [Syed Waleed Nawaz](https://www.linkedin.com/in/syed-waleed-nawaz/)
+
+If this repo helped you, star it and check out my other work.
